@@ -17,7 +17,7 @@ Følg disse trinnene for å sette opp prosjektet:
 2. Installer nødvendige avhengigheter.
 3. Kjør skriptet fra terminalen
 
-## Eksempel på kjøring
+### Eksempel på kjøring
 
 Bruk følgende kommando i terminalen for å starte backupen manuelt:
 
